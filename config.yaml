@@ -1,0 +1,17 @@
+# NGS Pipeline 配置
+samples:
+  - sample1
+  - sample2  # 添加更多样本
+  - sample3
+
+# 通用参数
+threads: 8
+ref_genome: hg38.fa  # 参考基因组 FASTA
+gtf: gencode.v44.annotation.gtf  # GTF 文件 (RNA-Seq 需要)
+adapters: TruSeq3-PE-2.fa  # 接头文件
+
+# 变体选择: dna 或 rna
+variant: rna  # 切换为 dna 以运行 DNA-Seq
+
+# 输出目录
+outdir: results
